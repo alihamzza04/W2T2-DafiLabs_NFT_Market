@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 200
+
+[rpc_endpoints]
+localhost = "http://127.0.0.1:8545"
+
+[etherscan]
+# Add your API key here if verifying on a public network
+# mainnet = { key = "YOUR_ETHERSCAN_API_KEY" }
